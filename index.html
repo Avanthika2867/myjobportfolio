@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<!--navigation menu-->
+<nav>
+    <div class="nav-container">
+        <div class="logo">
+            <span>V.Avanthika</span>
+
+        </div>
+        <div class="links">
+            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100"><a href="#home">Home</a></div>
+            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200"><a href="#about">About</a></div>
+            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="300"><a href="#skills">Skills</a></div>
+            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="400"><a href="#services">Services</a></div>
+            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="500"><a href="#projects">My Projects</a></div>
+            <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="600"><a href="#contact">Contact</a></div>
+        </div>
+        <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+
+    </div>
+    <div class="dropdown">
+        <div class="links">
+            <a href="#homw">Home</a>
+            <a href="#about" onclick="cancel()">About</a>
+            <a href="#skills" onclick="cancel()">Skills</a>
+            <a href="#services" onclick="cancel()">Services</a>
+            <a href="#projects" onclick="cancel()">My Projects</a>
+            <a href="#contact" onclick="cancel()">Contact</a>
+        
+        <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+        </div>
+    </div>
+</nav>
+<section id="home">
+    <div class="main-container">
+        <div class="image">
+            <img src="photo.png" alt="">
+        </div>
+        <div class="content">
+            <h1 data-aos="fade-left">
+                Hey, I'm <span>V.Avanthika</span>
+            </h1>
+            <div class="typewriter">
+                I'm a 
+                <span class="typewriter-text"></span>
+                <label for=""></label>
+            </div>
+            <p>I am a Computer Science student passionate about web development and programming.
+            I enjoy building responsive websites, learning new technologies, and creating projects that improve my skills.</p>
+            <div class="social-links">
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i></a>
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i></a>
+                <a href="#">
+                    <i class="fa-brands fa-linkedin"></i></a>
+                <a href="#">
+                    <i class="fa-brands fa-github"></i></a>
+            </div>
+            <div class="btn">
+                <button>Hire me</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!--About Section-->
+
+<section class="about" id="about">
+    <div class="content">
+        <div class="title">
+            <span>About Me</span>
+        </div>
+        <div class="about-details">
+            <div class="left">
+                <img src="photo.png" alt="">
+            </div>
+            <div class="right">
+                <div class="topic">Designing is my passion</div>
+                    <p>I am a Computer Science student with skills in HTML, CSS, JavaScript and Django. I enjoy creating responsive websites and continuously learning new technologies.</p>
+                    <div class="button">
+                    <button>Download Resume</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section class="skills" id="skills">
+    <div class="content">
+
+        <div class="title">
+            <span>My Skills</span>
+        </div>
+
+        <div class="skills-details">
+
+            <div class="text">
+                <div class="topic">
+                    Skills Reflect My Knowledge
+                </div>
+
+                <p data-aos="fade-right">
+                    I have experience with HTML, CSS, JavaScript, Python, PHP, and Django.
+                    I enjoy developing responsive websites and continuously improving my frontend and backend development skills.
+                </p>
+
+                <div class="experience">
+                    <div class="num">03</div>
+                    <div class="exp">
+                        Projects<br>Completed
+                    </div>
+                </div>
+            </div>
+
+            <div class="boxes">
+
+                <div class="box">
+                    <div class="topic">HTML</div>
+                    <div class="per">70%</div>
+                </div>
+
+                <div class="box">
+                    <div class="topic">CSS</div>
+                    <div class="per">60%</div>
+                </div>
+
+                <div class="box">
+                    <div class="topic">JavaScript</div>
+                    <div class="per">50%</div>
+                </div>
+
+                <div class="box">
+                    <div class="topic">PHP</div>
+                    <div class="per">50%</div>
+                </div>
+
+                <div class="box">
+                    <div class="topic">Django</div>
+                    <div class="per">50%</div>
+                </div>
+
+                <div class="box">
+                    <div class="topic">Python</div>
+                    <div class="per">75%</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!--My Services-->
+<section class="services" id="services">
+    <div class="content">
+        <div class="title">
+            <span>My Services</span>
+        </div>
+        <div class="boxes">
+            <div class="box">
+                <div class="icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <div class="topic">Web Development</div>
+                    <p>I build responsive websites and frontend user interfaces.</p>
+
+                </div>
+            </div>
+        </div>      
+    </div>
+</section>
+
+
+<!--My Projects-->
+
+<section class="projects" id="projects">
+    <div class="title">
+        <span>My Projects</span>
+    </div>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>E-Commerce Website</h3>
+            <p>Responsive shopping website built using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio showcasing skills and projects.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Django Project</h3>
+            <p>Web application built using Django framework.</p>
+        </div>
+
+    </div>
+</section>
+
+<!--Contact Me-->
+<section class="contact" id="contact">
+    <div class="content">
+        <div class="title">
+            <span>Contact Me</span>
+        </div>
+        <div class="text">
+            <div class="topic">Have any Project?</div>
+            <p>
+    I'm always open to discussing new projects, creative ideas, or opportunities to learn and grow.
+    Feel free to get in touch if you'd like to work together.</p>
+            <div class="button">
+                <button>Send Message</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Footer Section-->
+<footer>
+    <p>Designed & Developed by Avanthika</p>
+    <p>&copy:2026 All Rights Reserved</p>
+</footer>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    AOS.init({offset: 0});
+</script>
+<script src="main.js"></script>
+
+</body>
+</html>
